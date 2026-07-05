@@ -6,7 +6,6 @@ export type Cocktail = {
   price: number;
   flavor: Flavor;
   color: string;
-  composition: string;
 };
 
 const cocktailSeed: Array<[number, string]> = [
@@ -64,7 +63,6 @@ export const cocktails: Cocktail[] = cocktailSeed.map(([number, name], index) =>
   price: 50,
   flavor: flavorFor(name, index),
   color: colorFor(name),
-  composition: "(склад потрібно узгодити)",
 }));
 
 export const flavorMark: Record<Flavor, string> = {

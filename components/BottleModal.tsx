@@ -49,7 +49,6 @@ export default function BottleModal({ cocktail, onClose, secondaryLabel = "На�
                   <div className="cocktail-ticket__rule" />
                   <dl>
                     <div><dt>Смак</dt><dd><b>{flavorMark[cocktail.flavor]}</b> {cocktail.flavor}</dd></div>
-                    <div><dt>Склад</dt><dd>{cocktail.composition}</dd></div>
                   </dl>
                   <a href="#booking" onClick={onClose} className="btn-primary w-full justify-center"><CalendarDays size={18} /> Забронювати столик</a>
                   <button onClick={onClose} className="cocktail-ticket__back"><ArrowLeft size={17} /> {secondaryLabel}</button>
