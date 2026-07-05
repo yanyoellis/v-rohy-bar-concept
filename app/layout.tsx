@@ -8,6 +8,11 @@ const display = Unbounded({ subsets: ["cyrillic", "latin"], variable: "--font-di
 export const metadata: Metadata = {
   title: "V Rohy — бар у Тернополі",
   description: "Інтерактивне меню коктейлів у пронумерованих пляшках.",
+  applicationName: "V Rohy Bar",
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    shortcut: "/icon.svg",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
